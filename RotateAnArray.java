@@ -20,7 +20,7 @@ public class RotateAnArray {
 	}
 
 	public static void main(String[] args) {
-		int[] arr= {1,2,3,4,5,6,7};
+		int[] arr= {1,2,3,4,5,6,7,8};
 		rotateAnArray(arr,3);
 		for(int k=0; k<arr.length; k++) {
 			System.out.print(arr[k]+ " ");
