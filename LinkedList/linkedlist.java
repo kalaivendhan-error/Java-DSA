@@ -1,4 +1,8 @@
-package Algorithms;
+package LinkedList;
+
+
+//import Algorithms.Node;
+
 //import java.util.Exceptions;
 
 class Node{
@@ -91,7 +95,7 @@ class LinkedList{
 	
 }
 
-public class LinkedListLearn {
+public class linkedlist{
 
 	public static void main(String[] args) {
 		LinkedList l1= new LinkedList();
@@ -119,3 +123,4 @@ public class LinkedListLearn {
 	}
 
 }
+
