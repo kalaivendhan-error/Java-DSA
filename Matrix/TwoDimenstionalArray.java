@@ -1,6 +1,6 @@
 package Matrix;
 
-public class PrintZigZag {
+public class TwoDimenstionalArray {
 	
 	static int[][] swapColumn(int[][] arr) {
 		int i=0; int j=arr[0].length-1;
