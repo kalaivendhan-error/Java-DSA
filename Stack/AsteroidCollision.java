@@ -64,7 +64,7 @@ public class AsteroidCollision {
 	}
 	
 	public static void main(String[] args) {
-		int[] arr = {10,2,-5};
+		int[] arr = {5,10,-5};
 		asteroidCollision(arr);
 	}
 	

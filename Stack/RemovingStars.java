@@ -12,10 +12,7 @@ public class RemovingStars {
 				res.pop();
 			}
 		}
-
-		System.out.println(res);
-		
-		
+		System.out.println(res);	
 	}
 	
 	
